@@ -1,0 +1,122 @@
+/* ═══════════════════════════════════════════════════════
+   Explore Products — Floating Cards
+   ═══════════════════════════════════════════════════════ */
+
+.explore-products {
+  background: var(--black-deep);
+  position: relative;
+  overflow: hidden;
+}
+
+.explore-products__header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.explore-products__header .section-heading {
+  color: var(--text-hero);
+}
+
+.explore-products__header .section-subtext {
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.explore-products__grid {
+  max-width: 900px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  padding: 0 var(--container-padding);
+}
+
+.explore-products__card {
+  background: var(--black-soft);
+  border-radius: 16px;
+  padding: 50px 40px 40px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  border: 1px solid rgba(198, 161, 91, 0.08);
+}
+
+.explore-products__card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, var(--gold-primary), transparent);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.explore-products__card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 30px 80px rgba(198, 161, 91, 0.1);
+  border-color: rgba(198, 161, 91, 0.2);
+}
+
+.explore-products__card:hover::before {
+  opacity: 1;
+}
+
+.explore-products__image-wrap {
+  width: 200px;
+  height: 200px;
+  margin: 0 auto 30px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: linear-gradient(135deg, rgba(198, 161, 91, 0.1), rgba(198, 161, 91, 0.05));
+  padding: 15px;
+  transition: transform 0.5s ease;
+}
+
+.explore-products__card:hover .explore-products__image-wrap {
+  transform: scale(1.08);
+}
+
+.explore-products__image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+.explore-products__card-title {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-hero);
+  margin-bottom: 10px;
+}
+
+.explore-products__card-desc {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.5);
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+.explore-products__card-link {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold-primary);
+  transition: letter-spacing 0.3s ease;
+}
+
+.explore-products__card-link:hover {
+  letter-spacing: 4px;
+}
+
+@media (max-width: 650px) {
+  .explore-products__grid {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+  }
+}

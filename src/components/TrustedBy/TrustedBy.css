@@ -1,0 +1,74 @@
+/* ═══════════════════════════════════════════════════════
+   Trusted By — Marquee Logo Strip
+   ═══════════════════════════════════════════════════════ */
+
+.trusted {
+  background: #ffffff;
+  padding: 60px 0;
+  overflow: hidden;
+  position: relative;
+}
+
+.trusted__label {
+  text-align: center;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--text-sub);
+  margin-bottom: 40px;
+}
+
+.trusted__marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 30s linear infinite;
+}
+
+.trusted__marquee:hover {
+  animation-play-state: paused;
+}
+
+.trusted__logo-set {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  padding: 0 30px;
+}
+
+.trusted__logo {
+  height: 40px;
+  opacity: 0.35;
+  filter: grayscale(100%);
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+
+.trusted__logo:hover {
+  opacity: 1;
+  filter: grayscale(0%);
+  transform: scale(1.08);
+}
+
+/* Fade edges */
+.trusted::before,
+.trusted::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 120px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.trusted::before {
+  left: 0;
+  background: linear-gradient(to right, #ffffff, transparent);
+}
+
+.trusted::after {
+  right: 0;
+  background: linear-gradient(to left, #ffffff, transparent);
+}

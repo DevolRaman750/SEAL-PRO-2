@@ -1,0 +1,130 @@
+/* ═══════════════════════════════════════════════════════
+   Our Product Section
+   ═══════════════════════════════════════════════════════ */
+
+.our-product {
+  background: var(--section-gradient);
+  position: relative;
+  overflow: hidden;
+}
+
+.our-product__inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.our-product__text {
+  position: relative;
+  z-index: 1;
+}
+
+.our-product__description {
+  font-size: 1.05rem;
+  color: var(--text-sub);
+  line-height: 1.9;
+  margin-bottom: 32px;
+}
+
+.our-product__features {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.our-product__feature {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 0.95rem;
+  color: var(--text-body);
+  font-weight: 500;
+}
+
+.our-product__feature-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--gold-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 0.7rem;
+  flex-shrink: 0;
+}
+
+.our-product__visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.our-product__image-main {
+  width: 85%;
+  border-radius: 8px;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.12);
+  position: relative;
+  z-index: 2;
+  transition: transform 0.6s ease;
+}
+
+.our-product__image-main:hover {
+  transform: translateY(-8px);
+}
+
+.our-product__float-card {
+  position: absolute;
+  bottom: -20px;
+  right: -20px;
+  background: white;
+  padding: 24px 30px;
+  border-radius: 8px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+  z-index: 3;
+  animation: float 4s ease-in-out infinite;
+}
+
+.our-product__float-number {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--gold-primary);
+  line-height: 1;
+}
+
+.our-product__float-label {
+  font-size: 0.75rem;
+  color: var(--text-sub);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-top: 4px;
+}
+
+/* Decorative */
+.our-product__deco {
+  position: absolute;
+  top: -40px;
+  left: -40px;
+  width: 200px;
+  height: 200px;
+  border: 1px solid rgba(198, 161, 91, 0.15);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+@media (max-width: 900px) {
+  .our-product__inner {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+  .our-product__visual {
+    order: -1;
+  }
+}

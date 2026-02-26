@@ -1,0 +1,88 @@
+/* ═══════════════════════════════════════════════════════
+   Why SealPro — 3 Column
+   ═══════════════════════════════════════════════════════ */
+
+.why-sealpro {
+  background: #ffffff;
+  position: relative;
+}
+
+.why-sealpro__header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.why-sealpro__header .section-subtext {
+  margin: 0 auto;
+}
+
+.why-sealpro__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+}
+
+.why-sealpro__card {
+  text-align: center;
+  padding: 50px 30px;
+  position: relative;
+  transition: all 0.4s ease;
+  border-radius: 4px;
+}
+
+.why-sealpro__card:hover {
+  background: var(--soft-bg);
+}
+
+.why-sealpro__icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 28px;
+  background: linear-gradient(135deg, var(--gold-primary), var(--gold-dark));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  color: white;
+  transition: transform 0.4s ease;
+}
+
+.why-sealpro__card:hover .why-sealpro__icon {
+  transform: scale(1.1);
+}
+
+.why-sealpro__card-title {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--text-body);
+  margin-bottom: 14px;
+}
+
+.why-sealpro__card-desc {
+  font-size: 0.92rem;
+  color: var(--text-sub);
+  line-height: 1.8;
+}
+
+/* Dividers */
+.why-sealpro__card:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 25%;
+  height: 50%;
+  width: 1px;
+  background: linear-gradient(to bottom, transparent, rgba(198, 161, 91, 0.2), transparent);
+}
+
+@media (max-width: 768px) {
+  .why-sealpro__grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .why-sealpro__card:not(:last-child)::after {
+    display: none;
+  }
+}

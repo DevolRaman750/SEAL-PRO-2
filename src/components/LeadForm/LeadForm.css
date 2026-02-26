@@ -1,0 +1,122 @@
+/* ═══════════════════════════════════════════════════════
+   Lead Form — Minimal Luxury
+   ═══════════════════════════════════════════════════════ */
+
+.lead-form {
+  background: var(--black-deep);
+  position: relative;
+  overflow: hidden;
+}
+
+.lead-form__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.lead-form__text h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-weight: 600;
+  color: var(--text-hero);
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.lead-form__text p {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.5);
+  line-height: 1.8;
+  max-width: 420px;
+}
+
+/* Form */
+.lead-form__form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.lead-form__field {
+  position: relative;
+}
+
+.lead-form__input {
+  width: 100%;
+  padding: 18px 24px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(198, 161, 91, 0.15);
+  color: var(--text-hero);
+  font-size: 0.95rem;
+  font-family: var(--font-sans);
+  transition: all 0.3s ease;
+  border-radius: 2px;
+}
+
+.lead-form__input::placeholder {
+  color: rgba(255, 255, 255, 0.3);
+  font-weight: 300;
+}
+
+.lead-form__input:focus {
+  border-color: var(--gold-primary);
+  background: rgba(198, 161, 91, 0.04);
+}
+
+.lead-form__textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.lead-form__submit {
+  width: 100%;
+  padding: 18px;
+  font-size: 0.85rem;
+}
+
+/* Decorative */
+.lead-form__deco {
+  position: absolute;
+  right: -100px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 300px;
+  height: 300px;
+  border: 1px solid rgba(198, 161, 91, 0.06);
+  border-radius: 50%;
+}
+
+.lead-form__deco-2 {
+  position: absolute;
+  right: -60px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 200px;
+  height: 200px;
+  border: 1px solid rgba(198, 161, 91, 0.04);
+  border-radius: 50%;
+}
+
+.lead-form__success {
+  text-align: center;
+  padding: 40px;
+}
+
+.lead-form__success h3 {
+  font-family: var(--font-serif);
+  font-size: 1.8rem;
+  color: var(--gold-primary);
+  margin-bottom: 10px;
+}
+
+.lead-form__success p {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+@media (max-width: 768px) {
+  .lead-form__inner {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+}
